@@ -1,0 +1,15 @@
+{
+  "captured_ts_ns": 1700000000000000000,
+  "depth": {
+    "lastUpdateId": 1001,
+    "bids": [["64000.0", "1.5"], ["63999.5", "2.0"], ["63999.0", "1.0"]],
+    "asks": [["64000.5", "1.2"], ["64001.0", "2.5"], ["64001.5", "0.8"]]
+  },
+  "trades": [
+    {"id": 1, "price": "64000.2", "qty": "0.01", "time": 1700000000000, "isBuyerMaker": false},
+    {"id": 2, "price": "64000.3", "qty": "0.02", "time": 1700000000100, "isBuyerMaker": false},
+    {"id": 3, "price": "64000.1", "qty": "0.015", "time": 1700000000200, "isBuyerMaker": true},
+    {"id": 4, "price": "64000.4", "qty": "0.01", "time": 1700000000500, "isBuyerMaker": false},
+    {"id": 5, "price": "64000.0", "qty": "0.03", "time": 1700000000800, "isBuyerMaker": true}
+  ]
+}

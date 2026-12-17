@@ -1,3 +1,0 @@
-/mnt/data/v5_work/hft_event_strategy_v5/build/CMakeFiles/hft_demo.dir
-/mnt/data/v5_work/hft_event_strategy_v5/build/CMakeFiles/edit_cache.dir
-/mnt/data/v5_work/hft_event_strategy_v5/build/CMakeFiles/rebuild_cache.dir

@@ -15,11 +15,17 @@ min_impact = 0.60
 confirmation_required = true
 
 [signal]
-event_weight = 0.45
-micro_weight = 0.55
-entry_threshold = 0.65
+# Tuned by scripts/iterate_method.py on multi-episode synthetic feed (2026-03)
+# Winner pattern: entry_threshold=0.70, micro-heavy weights, full stack
+event_weight = 0.35
+micro_weight = 0.65
+entry_threshold = 0.70
 exit_threshold = 0.35
 persistence_threshold = 0.55
+# micro_only | micro_temporal | event_only | event_micro | full
+ab_mode = "full"
+use_temporal_memory = true
+one_entry_per_event = true
 
 [risk]
 dry_run = true
@@ -27,8 +33,13 @@ max_position = 1.0
 max_spread_bps = 15.0
 max_event_age_ms = 1500
 cooldown_ms = 1000
+max_daily_loss = 5.0
+max_open_notional = 50.0
+max_consecutive_losses = 3
 
 [execution]
 mode = "paper"
 order_type = "marketable_limit"
 max_slippage_bps = 5.0
+fill_mode = "mid"
+default_qty = 0.001

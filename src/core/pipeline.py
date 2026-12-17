@@ -2,6 +2,7 @@ from src.core.models import Event, MarketSnapshot, Signal
 from src.features.event_features import extract_event_features
 from src.signals.alpha_interface import AlphaEngine
 
+
 class EventPipeline:
     def __init__(self, alpha: AlphaEngine):
         self.alpha = alpha

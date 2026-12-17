@@ -1,0 +1,42 @@
+# Build
+build/
+cmake-build-*/
+**/target/
+*.o
+*.a
+*.so
+*.dylib
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+*.egg-info/
+dist/
+.eggs/
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# Runtime artifacts
+data/
+runs/
+logs/
+*.jsonl
+!testdata/**/*.jsonl
+!testdata/**/*.json
+
+# IDE / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Rust
+rust/**/Cargo.lock
